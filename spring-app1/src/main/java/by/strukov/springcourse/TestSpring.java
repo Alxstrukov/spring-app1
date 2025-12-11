@@ -8,25 +8,11 @@ public class TestSpring {
         ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext(
                 "applicationContext.xml");
 
-       /* Music music = context.getBean("musicBean", Music.class);
-        MusicPlayer player = new MusicPlayer(music);
-        player.playMusic();*/
-
-        /*MusicPlayer player = context.getBean("musicPlayer", MusicPlayer.class);
-        System.out.println(player.getName());
-        System.out.println(player.getVolume());
-        player.playMusic();
-        context.close();*/
-        /*MusicPlayer mp = context.getBean("musicPlayer", MusicPlayer.class);
-        mp.playMusic();*/
-
-
-        /*Computer computer = context.getBean("computer", Computer.class);
-        System.out.println(computer);
-        context.close();*/
-
-        MusicPlayer player = context.getBean("musicPlayer", MusicPlayer.class);
-        player.playMusic(GenresMusic.ROCK);
+        MusicPlayer player1 = context.getBean("musicPlayer", MusicPlayer.class);
+        MusicPlayer player2 = context.getBean("musicPlayer", MusicPlayer.class);
+        System.out.println(player1.getName());
+        System.out.println(player1.getVolume());
+        System.out.println(player1 == player2);
         context.close();
     }
 }

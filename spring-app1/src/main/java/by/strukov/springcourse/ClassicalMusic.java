@@ -9,7 +9,7 @@ import java.util.Random;
 
 @Component
 @Data
-public class ClassicalMusic implements Music{
+public class ClassicalMusic implements Music {
     private List<String> songs;
 
     public ClassicalMusic() {
@@ -17,7 +17,7 @@ public class ClassicalMusic implements Music{
         fillListSongs();
     }
 
-    private void fillListSongs(){
+    private void fillListSongs() {
         songs.add("П.И. Чайковский - Щелкунчик");
         songs.add("А.С. Грибоедов - Вальс ми минор");
         songs.add("Михаил Глинка - \"Руслан и Людмила\"");
@@ -25,7 +25,7 @@ public class ClassicalMusic implements Music{
 
     @Override
     public String getSong() {
-        Integer randomSongIndex = new Random().nextInt(0,3);
+        Integer randomSongIndex = new Random().nextInt(0, 3);
         return songs.get(randomSongIndex);
 //        return "П.И. Чайковский - Щелкунчик";
     }
