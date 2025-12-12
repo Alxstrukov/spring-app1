@@ -10,41 +10,7 @@
        http://www.springframework.org/schema/util
        http://www.springframework.org/schema/util/spring-util.xsd">
 
-    <context:property-placeholder location="classpath:musicPlayer.properties"/>
-    <context:component-scan base-package="by.strukov.springcourse"/>
+<!--    <context:property-placeholder location="classpath:musicPlayer.properties"/>-->
+<!--    <context:component-scan base-package="by.strukov.springcourse"/>-->
 
-    <!--<bean id="musicRockBean"
-          class="by.strukov.springcourse.RockMusic">
-    </bean>
-
-    <bean id="musicPatriotBean"
-          class="by.strukov.springcourse.PatriotMusic">
-    </bean>
-
-    <bean id="musicClassicalBean"
-          class="by.strukov.springcourse.ClassicalMusic">
-    </bean>
-
-    <util:list id="musicList" value-type="java.util.ArrayList">
-        <ref bean="musicRockBean"/>
-        <ref bean="musicPatriotBean"/>
-        <ref bean="musicClassicalBean"/>
-    </util:list>-->
-
-    <!--<bean id="musicPlayer"
-          class="by.strukov.springcourse.MusicPlayer">
-        <constructor-arg ref="musicBean"/>
-    </bean>-->
-    <!--<bean id="musicPlayer"
-          class="by.strukov.springcourse.MusicPlayer">
-        <property name="music" ref="musicBean"/>
-        <property name="name" value="Some name"/>
-        <property name="volume" value="50"/>
-    </bean>-->
-    <!--<bean id="musicPlayer"
-          class="by.strukov.springcourse.MusicPlayer">
-        <property name="musicList" ref="musicList"/>
-        <property name="name" value="${musicPlayer.name}"/>
-        <property name="volume" value="${musicPlayer.volume}"/>
-    </bean>-->
 </beans>
